@@ -4,7 +4,10 @@ A 5-phase war-inspired 2.5D top-down tactical tank game featuring decoupled Hull
 
 ## Download & Install on Android
 
-Download **`IronTreads-release.apk`** from the [v1.0.0 GitHub Release](https://github.com/brian-isadia/iron-treads-tank-game/releases/tag/v1.0.0) and install it on any Android 8.0+ (API 26–35) device.
+- **Direct APK Download (85 KB)**: [IronTreads-release.apk](https://github.com/brian-isadia/iron-treads-tank-game/raw/v1.0.0/releases/IronTreads-release.apk)
+- **Release Notes**: [v1.0.0 GitHub Release](https://github.com/brian-isadia/iron-treads-tank-game/releases/tag/v1.0.0)
+
+Install on any Android 8.0+ (API 26–35) device (enable "Install unknown apps" for your browser if prompted).
 
 - **Package**: `com.irontreads.tankwarfare` (`v1.0.0`)
 - **Orientation**: Landscape fullscreen (`sensorLandscape`)

@@ -4,6 +4,7 @@
 **/local.properties
 **/keystore/
 *.apk
+!releases/IronTreads-release.apk
 *.aab
 *.jks
 
