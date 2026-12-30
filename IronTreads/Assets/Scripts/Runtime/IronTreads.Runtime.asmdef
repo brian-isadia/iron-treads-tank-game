@@ -1,0 +1,19 @@
+{
+    "name": "IronTreads.Runtime",
+    "rootNamespace": "IronTreads.Runtime",
+    "references": [
+        "IronTreads.Core",
+        "Unity.InputSystem",
+        "Unity.AI.Navigation",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

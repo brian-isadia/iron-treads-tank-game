@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Tactical military olive badge background -->
+    <path
+        android:fillColor="#242C22"
+        android:pathData="M0,0h108v108h-108z" />
+    <path
+        android:fillColor="#3A4733"
+        android:pathData="M54,10 A44,44 0 1,1 53.99,10 Z" />
+    <!-- Tank tracks -->
+    <path
+        android:fillColor="#1B1E1A"
+        android:pathData="M28,34 h10 v44 h-10 z M70,34 h10 v44 h-10 z" />
+    <!-- Tank hull -->
+    <path
+        android:fillColor="#6D7E52"
+        android:pathData="M36,38 h36 v36 h-36 z" />
+    <!-- Turret & cannon barrel -->
+    <path
+        android:fillColor="#8C9E6C"
+        android:pathData="M43,45 h22 v22 h-22 z" />
+    <path
+        android:fillColor="#D9B24C"
+        android:pathData="M51,18 h6 v30 h-6 z" />
+</vector>

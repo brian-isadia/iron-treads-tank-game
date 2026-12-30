@@ -1,0 +1,23 @@
+# Android / Gradle build outputs & secrets
+**/.gradle/
+**/build/
+**/local.properties
+**/keystore/
+*.apk
+*.aab
+*.jks
+
+# Unity & .NET build outputs
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Oo]bj/
+**/[Bb]uilds/
+**/[Ll]ogs/
+**/[Uu]ser[Ss]ettings/
+Tools/**/bin/
+Tools/**/obj/
+IronTreads/Tools/**/bin/
+IronTreads/Tools/**/obj/
+.idea/
+.vs/
+*.iml
